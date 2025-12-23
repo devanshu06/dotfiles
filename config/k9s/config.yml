@@ -1,0 +1,4 @@
+logger:
+  tail: 5000  # Increase this value to display more lines
+  buffer: 5000 
+  sinceSeconds: -1
